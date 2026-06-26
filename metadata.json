@@ -1,0 +1,150 @@
+{
+  "toolscriptVersion": "1.0.0",
+  "version": "43.0.9",
+  "pageUuid": "88bb6bb4-13b4-11f0-8859-8be8ca7ff2de",
+  "appTemplate": {
+    "appMaxWidth": "1600px",
+    "inAppRetoolPillAppearance": "HIDE_MENU",
+    "pageCodeFolders": {
+      "object": {
+        "waAllManuf": {
+          "array": []
+        },
+        "ManufacturerList": {
+          "array": []
+        },
+        "Manufacturers": {
+          "array": []
+        },
+        "mn": {
+          "array": []
+        },
+        "updateManufacturerHandler": {
+          "array": []
+        },
+        "nameInput": {
+          "array": []
+        },
+        "shortBrandNameInput": {
+          "array": []
+        },
+        "countryInput": {
+          "array": []
+        },
+        "showRankInput": {
+          "array": []
+        },
+        "logoFileInput": {
+          "array": []
+        },
+        "showManufacturerInput": {
+          "array": []
+        },
+        "availableToDealersInput": {
+          "array": []
+        },
+        "newFlagInput": {
+          "array": []
+        },
+        "warrantyTermsInput": {
+          "array": []
+        },
+        "displayOnMainPageInput": {
+          "array": []
+        },
+        "homePageHTMLLabel": {
+          "array": []
+        },
+        "homePageHTMLInput": {
+          "array": []
+        },
+        "titleInput": {
+          "array": []
+        },
+        "pageHeaderInput": {
+          "array": []
+        },
+        "SEOText1Input": {
+          "array": []
+        },
+        "metaDescriptionTagInput": {
+          "array": []
+        },
+        "ManufacturerURLInput": {
+          "array": []
+        },
+        "parentManufacturerIDInput": {
+          "array": []
+        },
+        "X3YBrandCodeInput": {
+          "array": []
+        },
+        "editForm": {
+          "array": []
+        },
+        "addNewButton": {
+          "array": []
+        },
+        "isAddNewForm": {
+          "array": []
+        },
+        "addNewManufacturerHandler": {
+          "array": []
+        },
+        "keywordsInput": {
+          "array": []
+        },
+        "deleteActionHandler": {
+          "array": []
+        },
+        "deleteRowActionHandler": {
+          "array": []
+        },
+        "lastChangeUserInput": {
+          "array": []
+        },
+        "lastChangeDateInput": {
+          "array": []
+        },
+        "onAddNew": {
+          "array": []
+        },
+        "onEdit": {
+          "array": []
+        },
+        "removeParentManuf": {
+          "array": []
+        },
+        "queryManufacturers": {
+          "array": []
+        },
+        "SuppressFromPublishing": {
+          "array": []
+        },
+        "get": {
+          "array": []
+        },
+        "getInactive": {
+          "array": []
+        },
+        "getInactiveSuppressFromPublishing": {
+          "array": []
+        },
+        "getActiveSuppressFromPublishing": {
+          "array": []
+        },
+        "getAwaitingPublishingSuppressFromPublishing": {
+          "array": []
+        },
+        "getNotReadySuppressFromPublishing": {
+          "array": []
+        },
+        "getPending2Setup": {
+          "array": []
+        }
+      }
+    },
+    "isFetching": true,
+    "version": "3.334.0"
+  }
+}

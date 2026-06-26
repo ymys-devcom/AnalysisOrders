@@ -1,0 +1,1 @@
+SELECT MAX(AnalysisID) AS nuAnalysisID FROM CustomerAnalysisOrders

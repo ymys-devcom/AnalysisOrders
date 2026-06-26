@@ -1,0 +1,19 @@
+
+* {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+/* Hide retool pill */
+/* ._1PGQz._MEcgh {
+  visibility: hidden;
+} */
+
+._UaKyDn._IH3lVD {
+  visibility: hidden;
+}
+/* hide retool top bar */
+.presentation-canvas-padding .retool-canvas-container--with-navigation {
+  margin : 0px;
+  height: 100%;
+}
+
